@@ -1,0 +1,44 @@
+/* ==========================================================================
+   AP Tree Services — 404 page
+   ========================================================================== */
+.notfound {
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  background: var(--forest);
+  color: var(--snow);
+}
+.notfound__main {
+  position: relative;
+  text-align: center;
+  padding: 2rem;
+  max-width: 40rem;
+}
+.notfound__ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1.5px solid rgba(148, 196, 1, 0.3);
+}
+.notfound__ring--one { width: 420px; height: 420px; top: -80px; left: -60px; }
+.notfound__ring--two { width: 640px; height: 640px; bottom: -220px; right: -140px; }
+.notfound__mark { width: 96px; margin-inline: auto; position: relative; }
+.notfound__heading {
+  margin-top: 1.4rem;
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+}
+.notfound__body {
+  margin-top: 1.2rem;
+  color: var(--snow-soft);
+  max-width: 40ch;
+  margin-inline: auto;
+}
+.notfound__actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  justify-content: center;
+}
+@media (max-width: 480px) {
+  .notfound__actions .btn { width: 100%; }
+}

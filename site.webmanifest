@@ -1,0 +1,12 @@
+{
+  "name": "AP Tree Services",
+  "short_name": "AP Trees",
+  "description": "Tree surgeons in Kenilworth & the Midlands",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#16260F",
+  "theme_color": "#94C401",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" }
+  ]
+}
